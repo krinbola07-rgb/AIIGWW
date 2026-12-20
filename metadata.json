@@ -1,0 +1,6 @@
+{
+  "name": "Traço Local",
+  "description": "Gerador procedural de imagens 100% local, executado diretamente no navegador sem depender de IAs externas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
